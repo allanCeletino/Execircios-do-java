@@ -1,0 +1,98 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Ex2",
+      "request": "launch",
+      "mainClass": "Ex2",
+      "projectName": "execicios de logica_3b28eefd"
+    },
+    {
+      "type": "java",
+      "name": "Ex3",
+      "request": "launch",
+      "mainClass": "Ex3",
+      "projectName": "execicios de logica_3b28eefd"
+    },
+    {
+      "type": "java",
+      "name": "Ex1",
+      "request": "launch",
+      "mainClass": "Ex1",
+      "projectName": "execicios de logica_3b28eefd"
+    },
+    {
+      "type": "java",
+      "name": "Exec1",
+      "request": "launch",
+      "mainClass": "Exec1",
+      "projectName": "execicios de logica_3b28eefd"
+    },
+    {
+      "type": "java",
+      "name": "Exe13",
+      "request": "launch",
+      "mainClass": "Exe13",
+      "projectName": "execicios de logica_3b28eefd"
+    },
+    {
+      "type": "java",
+      "name": "Exe12",
+      "request": "launch",
+      "mainClass": "Exe12",
+      "projectName": "execicios de logica_3b28eefd"
+    },
+    {
+      "type": "java",
+      "name": "Exe11",
+      "request": "launch",
+      "mainClass": "Exe11",
+      "projectName": "execicios de logica_3b28eefd"
+    },
+    {
+      "type": "java",
+      "name": "Exe10",
+      "request": "launch",
+      "mainClass": "Exe10",
+      "projectName": "execicios de logica_3b28eefd"
+    },
+    {
+      "type": "java",
+      "name": "Ex8",
+      "request": "launch",
+      "mainClass": "Ex8",
+      "projectName": "execicios de logica_3b28eefd"
+    },
+    {
+      "type": "java",
+      "name": "Ex4",
+      "request": "launch",
+      "mainClass": "Ex4",
+      "projectName": "execicios de logica_3b28eefd"
+    },
+    {
+      "type": "java",
+      "name": "Ex6",
+      "request": "launch",
+      "mainClass": "Ex6",
+      "projectName": "execicios de logica_3b28eefd"
+    },
+    {
+      "type": "java",
+      "name": "Ex5",
+      "request": "launch",
+      "mainClass": "Ex5",
+      "projectName": "execicios de logica_3b28eefd"
+    },
+    {
+      "type": "java",
+      "name": "Run App",
+      "request": "launch",
+      "mainClass": "App",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}
+
